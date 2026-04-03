@@ -1,0 +1,30 @@
+let easyId = document.getElementById("easy");
+let mediumId = document.getElementById("medium");
+let hardId = document.getElementById("hard");
+let clickSound = new Audio("/assets/sounds/click.mp3");
+easyId.addEventListener("click", () => {
+    clickSound.currentTime = 0;
+    clickSound.play();
+    setTimeout(() => {
+        localStorage.setItem("level", "easy");
+        window.location.replace("../game/game.html");
+    }, 200);
+});
+mediumId.addEventListener("click", () => {
+    clickSound.currentTime = 0;
+    clickSound.play();
+    setTimeout(() => {
+        localStorage.setItem("level", "medium");
+        window.location.replace("../game/game.html");
+    }, 200);
+});
+hardId.addEventListener("click", () => {
+    clickSound.currentTime = 0;
+    clickSound.play();
+    setTimeout(() => {
+        localStorage.setItem("level", "hard");
+        window.location.replace("../game/game.html");
+    }, 200);
+});
+export {};
+//# sourceMappingURL=chooseLevel.js.map
